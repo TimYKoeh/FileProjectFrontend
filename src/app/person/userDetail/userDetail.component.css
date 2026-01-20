@@ -1,0 +1,50 @@
+img {
+    margin: 20px;
+    width: 200px; /* Setzt die feste Breite */
+    height: auto; /* Bewahrt das Seitenverhältnis */
+    border-radius: 50%; /* Optional: Macht das Bild rund */
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    border-bottom: 2px solid black; 
+    padding-bottom: 10px; 
+    margin-left: 10px; 
+    margin-right: 10px; 
+    width: calc(90%);
+}
+
+.extra-info {
+    margin-top: 20px;
+}
+
+.info-item {
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    width: 100px;
+}
+
+textarea {
+    display: inline-block;
+    width: calc(100% - 120px);
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#editButton {
+    display: inline-block;
+}
+
+.edit-buttons {
+    display: inline-block;
+}
+
+.edit-buttons button {
+    margin-right: 5px;
+}

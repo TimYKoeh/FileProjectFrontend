@@ -1,0 +1,13 @@
+<div class="user-page-container">
+  <div class="user-list-wrapper">
+<user-list
+  [list]="userList()"
+  (onDelete)="delete($event)"
+  (onCreate)="create($event)">
+</user-list>
+  </div>
+
+  <div class="user-detail-panel">
+    <router-outlet></router-outlet> 
+  </div>
+</div>

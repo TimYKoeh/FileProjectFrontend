@@ -1,0 +1,33 @@
+a{
+  margin-right: 20px;
+}
+  
+footer{
+  margin-top: 10px;
+}
+
+.fill-space{
+  flex: 1 1 auto;
+}
+
+mat-toolbar{
+  background-color: white;
+}
+.brand-name {
+  background-color: white;
+  padding: 10px; 
+  border: none; 
+}
+.nav {
+  color: rgb(0, 0, 0);
+  text-decoration: none; 
+  border-bottom: 2px solid transparent;
+}
+
+.nav:hover {
+  color: grey; 
+}
+
+.nav.active {
+  border-bottom-color: #00f;
+}

@@ -1,0 +1,9 @@
+.User-Group-create-container {
+    margin: 20px;
+  }
+
+.create-container label,
+.create-container input,
+.create-container button {
+    display: block;
+}

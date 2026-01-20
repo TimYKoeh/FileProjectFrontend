@@ -1,0 +1,25 @@
+<customStepper *ngIf="selectedUser$ | async as selectedUser">
+  <cdk-step label="User Details">
+    <person [editedPerson]="selectedUser"></person>
+  </cdk-step>
+
+  <cdk-step label="User Groups">
+    <ng-container *ngIf="allGroups$ | async as allGroups">
+      <ng-container *ngIf="associatedGroups$ | async as associatedGroups">
+        <associatedUserGroups
+          [userId]="selectedUser.uuid"
+          [allGroups]="allGroups"
+          [associatedGroups]="associatedGroups"
+          (toggleGroup)="onGroupToggle($event)">
+        </associatedUserGroups>
+      </ng-container>
+    </ng-container>
+
+
+    <div class="save-button">
+      <button mat-raised-button color="primary" (click)="saveChanges()">
+        Änderungen speichern
+      </button>
+    </div>
+  </cdk-step>
+</customStepper>

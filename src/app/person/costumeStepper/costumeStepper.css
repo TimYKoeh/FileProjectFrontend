@@ -1,0 +1,30 @@
+  .example-step-navigation-bar {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+  
+  .example-step {
+    background: transparent;
+    border: 0;
+    margin: 0 10px;
+    padding: 10px;
+    color: inherit;
+  }
+
+  .fill-space{
+    flex: 1 1 auto;
+  }
+  
+  
+  .example-step.example-active {
+    border-bottom: 2px solid;
+    border-bottom-color: #00f;
+    font-weight: 600;
+  }
+  
+  .example-nav-button {
+    background: transparent;
+    border: 0;
+    color: inherit;
+  }

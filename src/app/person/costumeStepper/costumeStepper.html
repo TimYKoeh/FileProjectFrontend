@@ -1,0 +1,18 @@
+<section class="example-container">
+    <header>
+        <button
+          class="example-step"
+          [class.example-active]="selectedIndex === 0"
+          (click)="selectStepByIndex(0)">Details</button>
+
+          <button
+          class="example-step"
+          [class.example-active]="selectedIndex === 1"
+          (click)="selectStepByIndex(1)">UserGroups</button>
+ 
+      
+    </header>
+  
+    <div [ngTemplateOutlet]="selected ? selected.content : null"></div>
+  </section>
+  

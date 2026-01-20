@@ -1,0 +1,32 @@
+.extra-info {
+    padding: 20px;
+  }
+  
+  mat-list {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+  }
+  
+  mat-list-item {
+    font-size: 18px;
+    padding: 10px;
+  }
+  
+  .greyed-out {
+    color: grey; /* Grey text color */
+    background-color: #f0f0f0; /* Light grey background */
+    text-decoration: line-through; /* Optional: strikethrough */
+  }
+
+  /* Ensure the checkbox is aligned properly */
+mat-list-item {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Make sure the checkbox has some space between the label */
+  mat-checkbox {
+    margin-right: 10px;
+  }
+  
+  

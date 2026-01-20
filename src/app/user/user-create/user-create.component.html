@@ -1,0 +1,18 @@
+<section class="create-container">
+    <h2>Create a new User</h2>
+    <form [formGroup]="applyForm">
+
+      <label for="Vorname">Vorame </label>
+      <input id="vorname" type="text" formControlName="vorname">
+
+      <label for="Nachname">Nachname </label>
+      <input id="nachnamename" type="text" formControlName="nachname">
+
+      <label for="name">Username </label>
+      <input id="name" type="text" formControlName="name">
+
+      <label for="email">email </label>
+      <input id="email" type="text" formControlName="email">
+       <button type="button" class="create-button" (click)="submitApplication()" class="primary" [disabled]="!applyForm.valid"> Create </button>
+    </form>
+  </section>

@@ -1,0 +1,45 @@
+<img src="./assets/profile-Pic.png" alt="Profile Picture">
+
+<!-- Loading state handled by async pipe -->
+<div>
+  <h1>{{ editedPerson.name }}</h1>
+
+  <!-- First Name -->
+  <div class="info-item">
+    <label for="firstName">Vorname:</label>
+    <textarea id="firstName" [readonly]="!editMode" [(ngModel)]="editedPerson.vorname"></textarea>
+  </div>
+
+  <!-- Surname -->
+  <div class="info-item">
+    <label for="surname">Nachname:</label>
+    <textarea id="surname" [readonly]="!editMode" [(ngModel)]="editedPerson.nachname"></textarea>
+  </div>
+
+  <!-- Email -->
+  <div class="info-item">
+    <label for="email">Email:</label>
+    <textarea id="email" [readonly]="!editMode" [(ngModel)]="editedPerson.email"></textarea>
+  </div>
+
+  <!-- Toggle Edit Mode Button -->
+  <ng-container *ngIf="!editMode; else editButtons">
+    <button id="editButton" (click)="toggleEdit()">
+      <mat-icon>edit</mat-icon>
+    </button>
+  </ng-container>
+
+  <!-- Edit Mode Buttons -->
+  <ng-template #editButtons>
+    <div class="edit-buttons">
+      <button id="saveButton" (click)="saveChanges()">
+        <mat-icon>check_circle</mat-icon>
+      </button>
+    </div>
+  </ng-template>
+</div>
+
+<!-- Loading State -->
+<ng-template #loading>
+  <div>Loading user details...</div>
+</ng-template>

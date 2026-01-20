@@ -1,0 +1,8 @@
+<section class="create-container">
+    <h2>Create a new Album</h2>
+    <form [formGroup]="applyForm">
+      <label for="name">Name </label>
+      <input id="name" type="text" formControlName="name" #message>
+      <button type="button" class="create-button" (click)="submitApplication()" (click)="openSnackBar(message.value)" class="primary" [disabled]="!applyForm.valid"> Create </button>
+    </form>
+  </section>

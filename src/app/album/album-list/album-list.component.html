@@ -1,0 +1,38 @@
+<div class="search-container">
+    <mat-icon>search</mat-icon>
+  <input type="text" placeholder="Search..." (input)="search($event)">
+</div>
+
+<div class="example-container mat-elevation-z8">
+
+  <button mat-fab class="minimalist-button fab-button" (click)="openAlbumCreateDialog()">
+    <mat-icon>add-circle</mat-icon>
+  </button> 
+
+  <mat-table [dataSource]="dataSource" matSort>
+   
+    <ng-container matColumnDef="uuid">
+      <mat-header-cell *matHeaderCellDef mat-sort-header> UUID </mat-header-cell>
+      <mat-cell *matCellDef="let album"> {{album.uuid}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="name">
+      <mat-header-cell *matHeaderCellDef mat-sort-header> Name </mat-header-cell>
+      <mat-cell *matCellDef="let album"> {{album.name}} </mat-cell>
+    </ng-container>
+
+    <ng-container matColumnDef="delete">
+      <mat-header-cell *matHeaderCellDef>
+      </mat-header-cell>
+
+      <mat-cell *matCellDef="let album" class="delete-cell">
+        <button mat-icon-button class="minimalist-button" (click)="onDelete.emit(album.uuid)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </mat-cell>
+    </ng-container>
+
+    <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+    <mat-row *matRowDef="let album; columns: displayedColumns;"></mat-row>
+  </mat-table>
+</div>

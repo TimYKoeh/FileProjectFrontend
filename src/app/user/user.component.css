@@ -1,0 +1,9 @@
+.user-page-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.user-list-wrapper {
+  width: 100%;
+}

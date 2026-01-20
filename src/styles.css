@@ -1,0 +1,31 @@
+/* You can add global styles to this file, and also import other style files */
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+
+.minimalist-button {
+    background-color: transparent;
+    box-shadow: none; 
+    border: none; 
+    color: inherit; 
+  }
+  
+  .minimalist-button:hover {
+    color: #999; 
+  }
+  
+
+  .create-container {
+    margin: 20px;
+  }
+
+  .search-container {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .minimalist-button {
+    margin-right: 5px;
+  }
+  

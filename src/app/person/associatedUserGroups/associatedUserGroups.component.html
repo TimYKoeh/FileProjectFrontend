@@ -1,0 +1,13 @@
+<div *ngIf="allGroups">
+  <div *ngIf="associatedGroups">
+    <mat-list>
+      <mat-list-item *ngFor="let group of allGroups">
+        <mat-checkbox 
+          [checked]="isAssociated(group)"  
+          (change)="toggleAssociation(group, $event.checked)">
+          {{ group.name }}
+        </mat-checkbox>
+      </mat-list-item>
+    </mat-list>
+  </div>
+</div>
