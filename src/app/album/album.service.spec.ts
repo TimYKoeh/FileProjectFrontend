@@ -1,9 +1,10 @@
 import { TestBed } from '@angular/core/testing';
 
 import { AlbumService } from './album.service';
-import { HttpClientTestingModule, HttpTestingController } from '@angular/common/http/testing';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { UserGroupService } from '../user-group/user-group.service';
 import { Album } from './model/album.model';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 
 describe('AlbumService', () => {
   let service: AlbumService;
@@ -11,9 +12,9 @@ describe('AlbumService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule],
-      providers: [UserGroupService]
-    });
+    imports: [],
+    providers: [UserGroupService, provideHttpClient(withInterceptorsFromDi()), provideHttpClientTesting()]
+});
     service = TestBed.inject(AlbumService);
     controller = TestBed.inject(HttpTestingController);6
   });

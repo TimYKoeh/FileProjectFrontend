@@ -1,7 +1,8 @@
 import { TestBed } from '@angular/core/testing';
 import { UserGroupService } from './user-group.service';
-import { HttpClientTestingModule, HttpTestingController } from '@angular/common/http/testing';
-import { UserGroup } from './model/user-group'; // Ensure this is the correct path
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { UserGroup } from './model/user-group';
+import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http'; // Ensure this is the correct path
 
 describe('UserGroupService', () => {
   let service: UserGroupService;
@@ -9,9 +10,9 @@ describe('UserGroupService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule],
-      providers: [UserGroupService]
-    });
+    imports: [],
+    providers: [UserGroupService, provideHttpClient(withInterceptorsFromDi()), provideHttpClientTesting()]
+});
     service = TestBed.inject(UserGroupService);
     controller = TestBed.inject(HttpTestingController);
   });

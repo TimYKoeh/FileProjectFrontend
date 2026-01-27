@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { Album } from './model/album.model';
-import {HttpClient} from '@angular/common/http'
+import { HttpClient } from '@angular/common/http'
 import {Observable} from 'rxjs/internal/Observable'
 import { catchError, of, tap } from 'rxjs';
 
